@@ -1,10 +1,10 @@
-# Deucarian Game Content Authoring
+# KernKit Game Content Authoring
 
 Current package version: 0.3.0
 
-Shared editor shell for Deucarian game content authoring providers.
+Shared editor shell for KernKits game content authoring providers.
 
-This package owns the `Tools/Deucarian/Authoring/Game Content...` window and its Deucarian Control Center contribution, provider discovery, the selected content-pack context, canonical record identity, lens orchestration, shared validation display, provider-owned edit-session orchestration, shared asset path helpers, rich preview panel primitives, and common create-result UI. Gameplay content types remain in their domain packages.
+This package owns the `Tools/Deucarian/Authoring/Game Content...` window and its KernKits Control Center contribution, provider discovery, the selected content-pack context, canonical record identity, lens orchestration, shared validation display, provider-owned edit-session orchestration, shared asset path helpers, rich preview panel primitives, and common create-result UI. Gameplay content types remain in their domain packages.
 
 Provider packages implement `IGameContentAuthoringProvider` in an Editor assembly and register with `GameContentAuthoringProviderRegistry`.
 
@@ -113,19 +113,19 @@ Use `#main` for stable package consumption and `#develop` when testing active pa
 
 ## When To Use This
 
-Use this package when you need Shared Deucarian editor shell and provider API for game content authoring packages.
+Use this package when you need Shared KernKits editor shell and provider API for game content authoring packages.
 
 Do not use this package to take ownership of capabilities outside its `AGENTS.md` boundary. Reusable behavior should stay with the package that owns that capability in the Package Registry governance docs.
 
 ## Quick Start
 
-1. Install the package through Deucarian Package Installer or Unity Package Manager using the URL above.
+1. Install the package through KernKit Package Installer or Unity Package Manager using the URL above.
 2. Let Unity finish resolving packages and compiling assemblies.
 3. Start from the package README sections above and the public runtime/editor APIs in this repository.
 
 ## Integrations
 
-Direct Deucarian package dependencies:
+Direct KernKit dependencies:
 
 - `com.deucarian.common`
 - `com.deucarian.editor`
@@ -135,7 +135,7 @@ Install optional companion packages only when their owned capability is needed b
 
 ## Troubleshooting
 
-- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required Deucarian dependencies are installed.
+- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required KernKit dependencies are installed.
 - Unity compile errors after install: let Package Manager finish resolving dependencies, then check asmdef references against `package.json` dependencies.
 - Behavior appears to belong in another package: consult `AGENTS.md` and the Package Registry governance docs before moving or duplicating code.
 
